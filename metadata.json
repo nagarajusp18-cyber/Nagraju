@@ -1,0 +1,6 @@
+{
+  "name": "MapSpec",
+  "description": "Analyze any real Google Maps business profile to generate a complete appointment booking website specification and live interactive preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
